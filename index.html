@@ -1,6 +1,6 @@
 <!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141317"><title>CHATVERSE · Сообщество Icekees</title></head><body><div id="mode">Демоверсия · данные в этом браузере · сетевые игры и внешние аккаунты доступны на сервере сообщества</div><div id="root">Открываем CHATVERSE…</div><style>body{background:#151419;color:#eee;font:15px system-ui}#mode{padding:8px;text-align:center;background:#382d47}</style><script type="module">
 const start=async()=>{
- await navigator.serviceWorker.register('./preview.js?v=mx2aswxr');await navigator.serviceWorker.ready;
+ await navigator.serviceWorker.register('./preview.js?v=mx2av07h');await navigator.serviceWorker.ready;
  if(!navigator.serviceWorker.controller)await new Promise(resolve=>navigator.serviceWorker.addEventListener('controllerchange',resolve,{once:true}));
  for(const name of ['app','games','verse','clips','admin']){const link=document.createElement('link');link.rel='stylesheet';link.href='/'+name+'.css';document.head.append(link)}
  await import('/app.js');
