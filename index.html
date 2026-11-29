@@ -1,8 +1,8 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141317"><title>CHATVERSE · Сообщество Icekees</title><meta name="chatverse-twitch-client-id" content="zguxlf9pr90ik9sicbyco827r09sur"></head><body><div id="mode">Демоверсия · данные в этом браузере · сетевые игры и внешние аккаунты доступны на сервере сообщества</div><div id="root">Открываем CHATVERSE…</div><style>body{background:#151419;color:#eee;font:15px system-ui}#mode{padding:8px;text-align:center;background:#382d47}</style><script type="module">
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#141317"><title>CHATVERSE · Сообщество Icekees</title><meta name="chatverse-twitch-client-id" content="zguxlf9pr90ik9sicbyco827r09sur"></head><body><div id="root">Открываем CHATVERSE…</div><style>body{background:#151419;color:#eee;font:15px system-ui}</style><script type="module">
 const start=async()=>{
  const params=new URLSearchParams(location.search);
  if(params.has('state')&&(params.has('code')||params.has('error')))history.replaceState(null,'',location.pathname+location.search+'#settings');
- const worker=new URL('./preview.js?v=mx2ffmv2',location.href);
+ const worker=new URL('./preview.js?v=mx2fsbn9',location.href);
  await navigator.serviceWorker.register(worker,{updateViaCache:'none'});
  await new Promise((resolve,reject)=>{
    const check=()=>{if(navigator.serviceWorker.controller?.scriptURL===worker.href){cleanup();resolve();}};
