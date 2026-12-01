@@ -2,7 +2,7 @@
 const start=async()=>{
  const params=new URLSearchParams(location.search);
  if(params.has('state')&&(params.has('code')||params.has('error')))history.replaceState(null,'',location.pathname+location.search+'#login');
- const worker=new URL('./preview.js?v=mx56a34r',location.href);
+ const worker=new URL('./preview.js?v=mx576qx8',location.href);
  await navigator.serviceWorker.register(worker,{updateViaCache:'none'});
  await new Promise((resolve,reject)=>{
    const check=()=>{if(navigator.serviceWorker.controller?.scriptURL===worker.href){cleanup();resolve();}};
@@ -10,7 +10,7 @@ const start=async()=>{
    const timer=setTimeout(()=>{cleanup();reject(new Error('Обнови страницу для запуска демоверсии.'));},12000);
    navigator.serviceWorker.addEventListener('controllerchange',check);check();
  });
- for(const name of ['app','games','verse','clips','admin']){const link=document.createElement('link');link.rel='stylesheet';link.href='/'+name+'.css';document.head.append(link)}
+ for(const name of ['app','games','verse','clips','admin','preferences']){const link=document.createElement('link');link.rel='stylesheet';link.href='/'+name+'.css';document.head.append(link)}
  await import('/app.js');
 };start().catch(e=>document.getElementById('root').textContent='Ошибка загрузки демоверсии: '+e.message);
 </script></body></html>
