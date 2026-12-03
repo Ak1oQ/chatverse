@@ -2,7 +2,7 @@
 const start=async()=>{
  const params=new URLSearchParams(location.search);
  if(params.has('state')&&(params.has('code')||params.has('error')))history.replaceState(null,'',location.pathname+location.search+'#login');
- const worker=new URL('./preview.js?v=mx7d4a0e',location.href);
+ const worker=new URL('./preview.js?v=mx7dcczm',location.href);
  await navigator.serviceWorker.register(worker,{updateViaCache:'none'});
  await new Promise((resolve,reject)=>{
    const check=()=>{if(navigator.serviceWorker.controller?.scriptURL===worker.href){cleanup();resolve();}};
